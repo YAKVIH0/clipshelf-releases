@@ -4,7 +4,7 @@
 
 ## Скачать
 
-[Последний релиз](../../releases/latest)
+[Последний релиз](https://github.com/YAKVIH0/clipshelf-releases/releases/latest)
 
 - **Apple Silicon** (M1–M4 и новее): `ClipShelf-<версия>-AppleSilicon-arm64.pkg`
 - **Intel**: `ClipShelf-<версия>-Intel-x86_64.pkg`
